@@ -1,6 +1,10 @@
 # StudyFlow
 
-Assignment and Lab Tracker.....
+<<<<<<< HEAD
+Assignment and Lab 
+=======
+Assignment and Lab Tracker.....ABC
+>>>>>>> feature-deshboard
 
 ## Description
 
